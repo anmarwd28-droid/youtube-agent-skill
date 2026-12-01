@@ -10,7 +10,8 @@ Use the exact file at the exact commit (raw URL) and check its size first.
 - #92 «ماذا لو صرخ ٨ مليارات إنسان معاً؟ 😱» SCHEDULED on blogId `8467885` for **16 Dec 2026 16:00** (post id 449122938), file at commit `450d5a359b73713c2e7025feebcbeec2969479e5` (39,954,916 bytes). December count on `8467885`: 1 of 20.
 - #93 «ماذا لو اختفى المشتري فجأة؟ 🪐» SCHEDULED on blogId `8467885` for **17 Dec 2026 16:00** (post id 449604341), file `videos/93-jupiter-gone/jup_short.mp4` at commit `b24981497340b4202e61d2790dfbaed5e9b558fe` (19,797,613 bytes), cover 1.5 s. December count on `8467885`: 2 of 20.
 - #94 «ماذا لو حلّ المريخ مكان القمر؟ 🔴» SCHEDULED on blogId `8467885` for **18 Dec 2026 16:00** (post id 449799190), file `videos/94-mars-moon/mrs_short.mp4` at commit `2784894b4ea962e2e5197eaf7d159cb25d93d2f5` (25,346,158 bytes), cover 1.6 s. December count on `8467885`: 3 of 20.
-- **Next free slot: 19 Dec 2026 16:00 on Metricool blogId `8467885`** (user, 1 Dec: ONE Short per day at 16:00 Baghdad, never past 20 per month on that account).
+- #95 «ماذا لو نبض قلبك ١٢٠٠ مرة في الدقيقة؟ 🐦» (hummingbird heart) SCHEDULED on blogId `8467885` for **19 Dec 2026 16:00** (post id 449999473), file `videos/95-hummingbird-heart/hum_short.mp4` at commit `58d080b1cfb657c4f091a4a94971dcffd77bad2a` (28,813,926 bytes), cover 2.5 s. December count on `8467885`: 4 of 20.
+- **Next free slot: 20 Dec 2026 16:00 on Metricool blogId `8467885`** (user, 1 Dec: ONE Short per day at 16:00 Baghdad, never past 20 per month on that account).
 
 ## 20 Nov late: NEWEST Metricool account blogId `8257196` (same YouTube channel)
 The account `8073705` went over its free limit for November (24 posts: 4 published + 20 scheduled; limit 20). The user switched to a new account `8257196` and said «انقل الي واصلات الحد». The 4 over-limit posts (29–30 Nov) were re-created on `8257196`, same times, texts, tags, covers, files from the commits below:
