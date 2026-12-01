@@ -35,7 +35,7 @@ I have two YouTube channels. They live in different Metricool accounts, and Clau
 | Name | "ماذا لو؟ Lab" | "Weird Space Lab" (was "BABY 🐦") |
 | Channel ID | `UCbbego5CIm5_6lwfvU2zXSA` (`@MadhaLawLab`) | `UC2Aav2c7K96ux-q1eJuuHYw` |
 | Language of everything in the video and on YouTube | Simple Modern Standard Arabic (فصحى) | English |
-| Metricool | newest account since 20 Nov: blogId `8257196` (before: `8073705` 13–20 Nov, `8065283` until 19 Nov 10:00, and `7907171`; both hit the free limit) | blogId `7966902` |
+| Metricool | newest account since 1 Dec: blogId `8467885` (before: `8257196` 20 Nov–1 Dec, `8073705` 13–20 Nov, `8065283` until 19 Nov 10:00, and `7907171`; both hit the free limit) | blogId `7966902` |
 | vidIQ | connected | not connected yet (public data only) |
 | Video folders in this repo | `videos/` | `weird-space-lab/videos/` |
 
@@ -62,7 +62,7 @@ Before any work that touches a channel (research, script, video, metadata, sched
 - 25 Nov evening (user): after each video finishes, check every shot (1-fps review) for mistakes, then schedule, then start the next one; keep going until the 5-hour usage limit (or ElevenLabs runs out).
 - 25 Nov evening (user): #86 made after the megalodon; new ElevenLabs key saved via the secure form on 25 Nov (10,000 characters, resets ~26 Dec). Keep going one at a time.
 - 25 Nov evening (user, angry): render with ONE worker only, never split the render into parallel parts (he says splitting is slower and costs more). render_chunks.sh now defaults to NW=1; never set NW higher.
-- 1 Dec (user): #91 goes into the last free slot (15 Dec 18:00, December 20/20). From then on schedule ONE Short per day (not two), starting 1 Jan 2027, never past 20 published per month.
+- 1 Dec (user): #91 went into the last slot of account 8257196 (15 Dec 18:00, 20/20). The user then switched Metricool to a NEW account, blogId `8467885` (same channel 1). From now on schedule ONE Short per day (not two) at 16:00 Baghdad (Metricool best time on this account), starting 16 Dec 2026, never past 20 published per month on that account.
 - vidIQ: use it for research, and update video metadata only after I approve the exact values.
 - vidIQ: reconnected on 13 Nov to a new vidIQ account linked to "ماذا لو؟ Lab": 150 credits a month (renews on the 13th). Spend them carefully: keyword research and title scoring cost 5 credits each.
 - Save vidIQ credits (user, 13 Nov: "قلل مال vidIQ حتى لا يخلص بسرعة"; tightened 17 Nov after a refill: «كحد اقصى كل فيديو 5 الى 10 بس»): at most 5–10 credits per video. Score at most 2 titles, do one keyword research only if it adds something, skip `vidiq_youtube_search`/`outliers` when the idea is already proven by earlier research saved in `reference/videos.md`, and never call paid tools just to double-check. Balance checks are free. The yt-* skills cost nothing, so lean on them.
@@ -75,7 +75,7 @@ Before any work that touches a channel (research, script, video, metadata, sched
 - Write scripts, narration, on-screen text, titles and descriptions in simple Modern Standard Arabic (فصحى) unless I ask otherwise.
 - Posting times (user, 17 Nov): two Shorts a day, 10:00 and 18:00 Baghdad (Metricool best times: a morning peak at 10:00 and an afternoon/evening peak at 16:00–18:00). Schedule new videos into the next free slot of that pattern; `videos/PENDING.md` keeps the next free slot.
 - **Metricool limit reminder (user, 20 Nov, angry that I forgot):** before EVERY scheduling, count the posts already scheduled + published in that calendar month on the current account and tell the user the count against the free limit (confirmed 20 Nov from Metricool help: Free plan = 20 PUBLISHED posts per calendar month, resets on the 1st; scheduling more is allowed but the extra ones fail to publish). Warn before going over; never schedule past it without his OK.
-- Metricool: since 20 Nov (late) the channel is on blogId `8257196`; before that `8073705` (posts up to 5 Dec are still scheduled there, see `videos/PENDING.md`). Earlier: blogId `8073705` (timezone Asia/Baghdad, YouTube only, checked 13 Nov). The previous account `8065283` hit the free limit; its posts up to 19 Nov 10:00 still publish by themselves; do not reschedule them. The older brand `q3_tvm` (blogId `7907171`) is not used. Use only the `youtube` provider. Never read, post to or change the Instagram account in that brand.
+- Metricool: since 1 Dec the channel is on blogId `8467885` (one Short a day, 16:00); 20 Nov–1 Dec it was `8257196` (posts up to 15 Dec still scheduled there); before that `8073705` (posts up to 5 Dec are still scheduled there, see `videos/PENDING.md`). Earlier: blogId `8073705` (timezone Asia/Baghdad, YouTube only, checked 13 Nov). The previous account `8065283` hit the free limit; its posts up to 19 Nov 10:00 still publish by themselves; do not reschedule them. The older brand `q3_tvm` (blogId `7907171`) is not used. Use only the `youtube` provider. Never read, post to or change the Instagram account in that brand.
 
 ## Channel 2: "Weird Space Lab"
 
