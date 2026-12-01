@@ -4,6 +4,11 @@ Metricool for this channel is now blogId `8257196` (since 20 Nov late; before: `
 
 Use the exact file at the exact commit (raw URL) and check its size first.
 
+## 1 Dec: #91 scheduled (December full)
+- #91 «ماذا لو أمطرت السماء مطراً أحمر؟ 🌧️» SCHEDULED on blogId `8257196` for **15 Dec 18:00** Baghdad (post id 448786838), file `videos/91-red-rain/red_short.mp4` at commit `0c3640c428cacd25f480babfa0478229f4af3239` (39,220,182 bytes), cover 2.5 s.
+- December on `8257196`: **20 of 20** (6 Dec 10:00 → 15 Dec 18:00). Do not schedule anything more in December.
+- **Next free slot: 1 Jan 2027 10:00**, then ONE Short per day (user, 1 Dec), never past 20 per month.
+
 ## 20 Nov late: NEWEST Metricool account blogId `8257196` (same YouTube channel)
 The account `8073705` went over its free limit for November (24 posts: 4 published + 20 scheduled; limit 20). The user switched to a new account `8257196` and said «انقل الي واصلات الحد». The 4 over-limit posts (29–30 Nov) were re-created on `8257196`, same times, texts, tags, covers, files from the commits below:
 | Video | Date | New post id on 8257196 |
