@@ -7,7 +7,8 @@ Use the exact file at the exact commit (raw URL) and check its size first.
 ## 1 Dec: #91 scheduled (December full)
 - #91 «ماذا لو أمطرت السماء مطراً أحمر؟ 🌧️» SCHEDULED on blogId `8257196` for **15 Dec 18:00** Baghdad (post id 448786838), file `videos/91-red-rain/red_short.mp4` at commit `0c3640c428cacd25f480babfa0478229f4af3239` (39,220,182 bytes), cover 2.5 s.
 - December on `8257196`: **20 of 20** (6 Dec 10:00 → 15 Dec 18:00). Do not schedule anything more in December.
-- **Next free slot: 16 Dec 2026 16:00 on NEW Metricool account blogId `8467885`** (user, 1 Dec), then ONE Short per day at 16:00 Baghdad, never past 20 per month on that account.
+- #92 «ماذا لو صرخ ٨ مليارات إنسان معاً؟ 😱» SCHEDULED on blogId `8467885` for **16 Dec 2026 16:00** (post id 449122938), file at commit `450d5a359b73713c2e7025feebcbeec2969479e5` (39,954,916 bytes). December count on `8467885`: 1 of 20.
+- **Next free slot: 17 Dec 2026 16:00 on Metricool blogId `8467885`** (user, 1 Dec: ONE Short per day at 16:00 Baghdad, never past 20 per month on that account).
 
 ## 20 Nov late: NEWEST Metricool account blogId `8257196` (same YouTube channel)
 The account `8073705` went over its free limit for November (24 posts: 4 published + 20 scheduled; limit 20). The user switched to a new account `8257196` and said «انقل الي واصلات الحد». The 4 over-limit posts (29–30 Nov) were re-created on `8257196`, same times, texts, tags, covers, files from the commits below:
