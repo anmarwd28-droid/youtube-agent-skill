@@ -13,7 +13,8 @@ Use the exact file at the exact commit (raw URL) and check its size first.
 - #95 «ماذا لو نبض قلبك ١٢٠٠ مرة في الدقيقة؟ 🐦» (hummingbird heart) SCHEDULED on blogId `8467885` for **19 Dec 2026 16:00** (post id 449999473), file `videos/95-hummingbird-heart/hum_short.mp4` at commit `58d080b1cfb657c4f091a4a94971dcffd77bad2a` (28,813,926 bytes), cover 2.5 s. December count on `8467885`: 4 of 20.
 - #96 «ماذا لو اختفى الحديد ٥ ثوانٍ فقط؟ 🔩» SCHEDULED on blogId `8467885` for **20 Dec 2026 16:00** (post id 450136794), file `videos/96-iron-gone/fe_short.mp4` at commit `d7b34f0b09d60d6e280c2732cf2ff06f86b1ce6e` (28,762,809 bytes), cover 1.5 s. December count on `8467885`: 5 of 20.
 - #97 «ماذا لو أصبح دمك أزرق؟ 🐙» SCHEDULED on blogId `8467885` for **21 Dec 2026 16:00** (post id 450219701), file `videos/97-blue-blood/bl_short.mp4` at commit `480cad9dbb810f7d97f3fe5d5af4d59cb313de14` (26,633,641 bytes), cover 2.6 s. December count on `8467885`: 6 of 20.
-- **Next free slot: 22 Dec 2026 16:00 on Metricool blogId `8467885`** (user, 1 Dec: ONE Short per day at 16:00 Baghdad, never past 20 per month on that account).
+- #98 «ماذا لو توقّف القمر فجأة؟ 🌕» SCHEDULED on blogId `8467885` for **22 Dec 2026 16:00** (post id 450632224), file `videos/98-moon-stops/ms_short.mp4` at commit `c46a3bce0d2acef835c78e8cf4e94a2e5a8714fd` (27,082,750 bytes), cover 1.5 s. December count on `8467885`: 7 of 20.
+- **Next free slot: 23 Dec 2026 16:00 on Metricool blogId `8467885`** (user, 1 Dec: ONE Short per day at 16:00 Baghdad, never past 20 per month on that account).
 
 ## 20 Nov late: NEWEST Metricool account blogId `8257196` (same YouTube channel)
 The account `8073705` went over its free limit for November (24 posts: 4 published + 20 scheduled; limit 20). The user switched to a new account `8257196` and said «انقل الي واصلات الحد». The 4 over-limit posts (29–30 Nov) were re-created on `8257196`, same times, texts, tags, covers, files from the commits below:
