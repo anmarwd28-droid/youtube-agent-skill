@@ -15,7 +15,8 @@ Use the exact file at the exact commit (raw URL) and check its size first.
 - #97 «ماذا لو أصبح دمك أزرق؟ 🐙» SCHEDULED on blogId `8467885` for **21 Dec 2026 16:00** (post id 450219701), file `videos/97-blue-blood/bl_short.mp4` at commit `480cad9dbb810f7d97f3fe5d5af4d59cb313de14` (26,633,641 bytes), cover 2.6 s. December count on `8467885`: 6 of 20.
 - #98 «ماذا لو توقّف القمر فجأة؟ 🌕» SCHEDULED on blogId `8467885` for **22 Dec 2026 16:00** (post id 450632224), file `videos/98-moon-stops/ms_short.mp4` at commit `c46a3bce0d2acef835c78e8cf4e94a2e5a8714fd` (27,082,750 bytes), cover 1.5 s. December count on `8467885`: 7 of 20.
 - #99 «ماذا لو تضاعف هواء الأرض فجأة؟ 🌍» SCHEDULED on blogId `8467885` for **23 Dec 2026 16:00** (post id 451096747), file `videos/99-air-doubled/air_short.mp4` at commit `0583ad63a348e94b284a74d347c074a19ccd2343` (30,563,975 bytes), cover 1.9 s. December count on `8467885`: 8 of 20.
-- **Next free slot: 24 Dec 2026 16:00 on Metricool blogId `8467885`** (user, 1 Dec: ONE Short per day at 16:00 Baghdad, never past 20 per month on that account).
+- #100 «ماذا لو كان لديك ٦ أصابع في كل يد؟ 🖐️» SCHEDULED on blogId `8467885` for **24 Dec 2026 16:00** (post id 451304747), file `videos/100-six-fingers/fg_short.mp4` at commit `6e4dc966a42ef7a64cae2dde6b6abced74a29299` (21,407,999 bytes), cover 2.2 s. December count on `8467885`: 9 of 20.
+- **Next free slot: 25 Dec 2026 16:00 on Metricool blogId `8467885`** (user, 1 Dec: ONE Short per day at 16:00 Baghdad, never past 20 per month on that account).
 
 ## 20 Nov late: NEWEST Metricool account blogId `8257196` (same YouTube channel)
 The account `8073705` went over its free limit for November (24 posts: 4 published + 20 scheduled; limit 20). The user switched to a new account `8257196` and said «انقل الي واصلات الحد». The 4 over-limit posts (29–30 Nov) were re-created on `8257196`, same times, texts, tags, covers, files from the commits below:
